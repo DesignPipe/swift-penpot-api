@@ -8,8 +8,8 @@ let package = Package(
         .library(name: "PenpotAPI", targets: ["PenpotAPI"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/mattt/swift-yyjson", from: "0.5.0"),
-        .package(url: "https://github.com/pointfreeco/swift-custom-dump", from: "1.3.0"),
+        .package(url: "https://github.com/mattt/swift-yyjson", from: "0.6.1"),
+        .package(url: "https://github.com/pointfreeco/swift-custom-dump", from: "1.7.3"),
     ],
     targets: [
         .target(
